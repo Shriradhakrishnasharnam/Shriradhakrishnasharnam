@@ -117,7 +117,13 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 
 ### ✦ Latest Release on Shriradhakrishnasharnam Records
 <!-- SHRIRADHAKRISHNASHARNAM-RECORDS:START -->
-- [Tera Krishna Ji Karenge Beda Par | तेरा कृष्ण जी करेंगे बेड़ा पार उदासी मन काहे को करे | Heal Stress](https://www.youtube.com/watch?v=D0hqGzf7UGU)
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=D0hqGzf7UGU" target="_blank">
+    <img src="https://img.youtube.com/vi/D0hqGzf7UGU/hqdefault.jpg" width="480" alt="Tera Krishna Ji Karenge Beda Par | तेरा कृष्ण जी करेंगे बेड़ा पार उदासी मन काहे को करे | Heal Stress" />
+  </a>
+  <br/>
+  <strong><a href="https://www.youtube.com/watch?v=D0hqGzf7UGU" target="_blank">Tera Krishna Ji Karenge Beda Par | तेरा कृष्ण जी करेंगे बेड़ा पार उदासी मन काहे को करे | Heal Stress</a></strong>
+</div>
 <!-- SHRIRADHAKRISHNASHARNAM-RECORDS:END -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=32&duration=3500&pause=1000&color=D97706&center=true&vCenter=true&width=750&height=40&lines=Now+Streaming+on+Shriradhakrishnasharnam+Records;Devotional+Release" alt="Latest Release Ticker" />
