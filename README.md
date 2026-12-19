@@ -2,6 +2,24 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B45309,50:D97706,100:1E1B4B&height=210&section=header&text=Jai%20Shri%20Radha%20Krishna!&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Bridging%20Eternal%20Spirituality%20and%20Artificial%20Intelligence&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Jai Shri Radha Krishna Banner" />
 </div>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/radha-krishna-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/radha-krishna-light.png" />
+    <img src="./assets/radha-krishna-light.png" width="340" alt="Shri Radha Krishna" />
+  </picture>
+</div>
+<br/>
+
+<!-- Mangalacharan (Shrimad Bhagavad Gita 10.8) -->
+<div align="center">
+  <p><em><strong>मङ्गलाचरण</strong></em></p>
+  <p>
+    <strong>अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।</strong><br/>
+    <strong>इति मत्वा भजन्ते मां बुधा भावसमन्विताः ॥</strong>
+  </p>
+  <p><em>— Shrimad Bhagavad Gita 10.8 —<br/>"I am the source of all spiritual and material worlds; everything emanates from Me. Knowing this, the wise worship Me with deep devotion."</em></p>
+</div>
 
 <br/>
 
@@ -23,16 +41,15 @@
 
 <br/>
 
-<!-- Mangalacharan (Shrimad Bhagavad Gita 10.8) -->
+<!-- Mangalacharan (Shrimad Bhagavad Gita 15.7) -->
 <div align="center">
-  <p><em><strong>मङ्गलाचरण</strong></em></p>
+  <p><em><strong>गीतामृतम्</strong></em></p>
   <p>
-    <strong>अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।</strong><br/>
-    <strong>इति मत्वा भजन्ते मां बुधा भावसमन्विताः ॥</strong>
+    <strong>ममैवांशो जीवलोके जीवभूतः सनातनः ।</strong><br/>
+    <strong>मनःषष्ठानीन्द्रियाणि प्रकृतिस्थानि कर्षति ॥</strong>
   </p>
-  <p><em>— Shrimad Bhagavad Gita 10.8 —<br/>"I am the source of all spiritual and material worlds; everything emanates from Me. Knowing this, the wise worship Me with deep devotion."</em></p>
+  <p><em>— Shrimad Bhagavad Gita 15.7 —<br/>"An eternal fragment of Myself becomes the living soul in the world of life, and draws to itself the senses, with the mind as the sixth, abiding in material nature."</em></p>
 </div>
-
 <br/>
 
 ---
