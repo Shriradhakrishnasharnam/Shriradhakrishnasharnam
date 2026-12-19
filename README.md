@@ -64,7 +64,7 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 | ◈ **Shriradhakrishnasharnam AI Platform** | ![AI](https://img.shields.io/badge/Artificial_Intelligence-1E1B4B?style=flat-square) | Leveraging intelligent systems to make eternal spiritual wisdom accessible, interactive, and deeply insightful. | [![Explore](https://img.shields.io/badge/Explore-B45309?style=flat-square)](https://linktr.ee/Shriradhakrishnasharnam) |
 | ◈ **Shriradhakrishnasharnam! Knowledge Graph** | ![KG](https://img.shields.io/badge/Knowledge_Systems-0F766E?style=flat-square) | Structuring sacred scriptures, philosophies, and spiritual concepts into a connected, queryable semantic network. | [![Overview](https://img.shields.io/badge/Overview-0F766E?style=flat-square)](https://linktr.ee/Shriradhakrishnasharnam) |
 | ◈ **Shriradhakrishna Naam Jaap Sadhana** | ![Sadhana](https://img.shields.io/badge/Devotional_Practice-B45309?style=flat-square) | A dedicated spiritual initiative supporting disciplined Naam Jaap, devotion, and daily contemplative practice. | [![Live App](https://img.shields.io/badge/Live_App-B45309?style=flat-square)](https://shriradhakrishnasharnam.github.io/Shriradhakrishna-Naam-Jaap-Sadhana/) |
-| ◈ **Srishti Kalachakra** | ![Cosmology](https://img.shields.io/badge/Vedic_Cosmology_%26_Astrophysics-4C1D95?style=flat-square) | Interactive Streamlit cosmology app built with Astropy & Plotly — featuring a redshift calculator, Hubble explorer, live NASA feeds, and a 3D solar system. *(Closed-source)* | [![Live Demo](https://img.shields.io/badge/Live_App-4C1D95?style=flat-square)](YOUR_SRISHTI_KALACHAKRA_APP_URL) |
+| ◈ **Srishti Kalachakra** | ![Cosmology](https://img.shields.io/badge/Vedic_Cosmology_%26_Astrophysics-4C1D95?style=flat-square) | Interactive Streamlit cosmology app built with Astropy & Plotly — featuring a redshift calculator, Hubble explorer, live NASA feeds, and a 3D solar system. *(Closed-source)* | [![Live Demo](https://img.shields.io/badge/Live_App-4C1D95?style=flat-square)](SRISHTI_KALACHAKRA) |
 | ◈ **Shriradhakrishnasharnam Meditation** | ![Meditation](https://img.shields.io/badge/Mindfulness_%26_Consciousness-D97706?style=flat-square) | Guiding seekers toward inner stillness, clarity, and elevated spiritual awareness through structured meditation. | [![Practice](https://img.shields.io/badge/Practice-D97706?style=flat-square)](https://youtube.com/Shriradhakrishnasharnam) |
 
 ---
@@ -124,7 +124,6 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 </div>
 
 <!-- YOUTUBE-RECORDS:START -->
-- *Run the GitHub Action workflow below to automatically display the single latest video from Shriradhakrishnasharnam Records here.*
 <!-- YOUTUBE-RECORDS:END -->
 
 ---
@@ -183,12 +182,6 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 - [Refutation of Meat Consumption and Animal Sacrifice in the Vedas: An Evidence-Based Analysis](https://shriradhakrishnasharnam.wordpress.com/2025/02/02/refutation-of-meat-consumption-and-animal-sacrifice-in-the-vedas-an-evidence-based-analysis/)
 - [Scientific Temperament and the Rational Basis for Belief in God](https://shriradhakrishnasharnam.wordpress.com/2025/01/15/scientific-temperament-and-the-rational-basis-for-belief-in-god/)
 <!-- WORDPRESS-POST-LIST:END -->
-- [If You Can&#39;t Rule the Nation, Break the Nation – The Deep State War on India&#39;s Rise](https://shriradhakrishnasharnam.blogspot.com/2026/07/if-you-cant-rule-nation-break-nation_0149254763.html)
-- [The Samarpan](https://shriradhakrishnasharnam.blogspot.com/2026/07/the-samarpan.html)
-- [Designing the Web : Crafting Digital Experiences](https://shriradhakrishnasharnam.blogspot.com/2026/07/designing-web-crafting-digital.html)
-- [Exploring Samarpan: A Devotional Musical Journey](https://shriradhakrishnasharnam.wordpress.com/2026/07/18/exploring-samarpan-a-devotional-musical-journey/)
-- [Shri Krishna: The Supreme Godhead and His Eternal Teachings](https://shriradhakrishnasharnam.blogspot.com/2025/02/shri-krishna-supreme-godhead-and-his.html)
-<!-- BLOG-POST-LIST:END -->
 
 ---
 
