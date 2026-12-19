@@ -69,8 +69,6 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 
 ---
 
----
-
 ## ❖ Firefox Extensions
 
 | Extension | Category | Purpose & Features | Link |
