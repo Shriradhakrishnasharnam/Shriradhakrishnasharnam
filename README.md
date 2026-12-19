@@ -23,33 +23,107 @@
 
 <br/>
 
+<!-- Mangalacharan (Shrimad Bhagavad Gita 10.8) -->
+<div align="center">
+  <p><em><strong>मङ्गलाचरण</strong></em></p>
+  <p>
+    <strong>अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते ।</strong><br/>
+    <strong>इति मत्वा भजन्ते मां बुधा भावसमन्विताः ॥</strong>
+  </p>
+  <p><em>— Shrimad Bhagavad Gita 10.8 —<br/>"I am the source of all spiritual and material worlds; everything emanates from Me. Knowing this, the wise worship Me with deep devotion."</em></p>
+</div>
+
+<br/>
+
 ---
 
 ## ❖ About Me
 
 **Jai Shri Radha Krishna!** I am **B R Shriradhakrishnasharnam** (`@Shriradhakrishnasharnam`), Founder & CEO of **Shriradhakrishnasharnam Informatics** — a non-profit organization dedicated to advancing **Artificial Intelligence** and **Spiritual Knowledge Systems**.
 
-As a visionary, prolific writer, and global speaker, I believe Artificial Intelligence can serve as a transformative bridge to deepen the understanding, preservation, and living practice of spirituality — harmonizing rigorous scientific inquiry with timeless Vedic consciousness.
+I am also a **Ph.D. Research Scholar in Comparative Religion & Philosophy at Sampurnanand Sanskrit Vishwavidyalaya, Varanasi**, where my doctoral research examines the *Shrimad Bhagavatam* creation doctrine alongside modern cosmology.
+
+As a visionary, prolific writer, devotional music artist, and global speaker, I believe Artificial Intelligence can serve as a transformative bridge to deepen the understanding, preservation, and living practice of spirituality — harmonizing rigorous scientific inquiry with timeless Vedic consciousness.
 
 > *"Where modern intelligence meets eternal consciousness, technology becomes a path to inner awakening."*
 
+- ✦ **Academic Affiliation:** Ph.D. Research Scholar, Comparative Religion & Philosophy, Sampurnanand Sanskrit Vishwavidyalaya, Varanasi
+- ✦ **Research Focus:** Examining the *Shrimad Bhagavatam* creation doctrine in dialogue with modern astrophysics and cosmology
 - ✦ **Mission:** Building intelligent systems and structured frameworks that bridge science and spirituality
 - ✦ **Current Studies:** *Shrimad Bhagavad Gita*, *Shrimad Bhagavatam Mahapuran*, Astrophysics, and Artificial Intelligence
 - ✦ **Open to Collaborate:** AI applications in Spiritual Knowledge Systems, Knowledge Graphs, and ethical AI research
 - ✦ **Writing & Speaking:** Sharing insights on AI and spirituality with audiences around the world
-- ✦ **Direct Contact:** [@Shriradhakrsna on X (Twitter)](https://twitter.com/Shriradhakrsna)
+- ✦ **Direct Contact:** [@Shriradhakrsna on X (Twitter)](https://twitter.com/Shriradhakrsna) | `Shriradhakrishnasharnamji[at]gmail.com`
 
 ---
 
 ## ❖ Flagship Initiatives & Projects
 
-| Initiative | Domain | Vision & Purpose |
-| :--- | :--- | :--- |
-| ◈ **Shriradhakrishnasharnam AI Platform** | ![AI](https://img.shields.io/badge/Artificial_Intelligence-1E1B4B?style=flat-square) | Leveraging intelligent systems to make eternal spiritual wisdom accessible, interactive, and deeply insightful. |
-| ◈ **Shriradhakrishnasharnam! Knowledge Graph** | ![KG](https://img.shields.io/badge/Knowledge_Systems-0F766E?style=flat-square) | Structuring sacred scriptures, philosophies, and spiritual concepts into a connected, queryable semantic network. |
-| ◈ **Shriradhakrishna Naam Jaap Sadhana** | ![Sadhana](https://img.shields.io/badge/Devotional_Practice-B45309?style=flat-square) | A dedicated spiritual initiative supporting disciplined Naam Jaap, devotion, and daily contemplative practice. |
-| ◈ **Srishti Kalachakra** | ![Cosmology](https://img.shields.io/badge/Vedic_Cosmology_%26_Astrophysics-4C1D95?style=flat-square) | Exploring cosmic time cycles, creation frameworks, and the intersection of Vedic cosmology with modern astrophysics. |
-| ◈ **Shriradhakrishnasharnam Meditation** | ![Meditation](https://img.shields.io/badge/Mindfulness_%26_Consciousness-D97706?style=flat-square) | Guiding seekers toward inner stillness, clarity, and elevated spiritual awareness through structured meditation. |
+| Initiative | Domain | Vision & Description | Link |
+| :--- | :--- | :--- | :--- |
+| ◈ **Shriradhakrishnasharnam AI Platform** | ![AI](https://img.shields.io/badge/Artificial_Intelligence-1E1B4B?style=flat-square) | Leveraging intelligent systems to make eternal spiritual wisdom accessible, interactive, and deeply insightful. | [![Explore](https://img.shields.io/badge/Explore-B45309?style=flat-square)](https://linktr.ee/Shriradhakrishnasharnam) |
+| ◈ **Shriradhakrishnasharnam! Knowledge Graph** | ![KG](https://img.shields.io/badge/Knowledge_Systems-0F766E?style=flat-square) | Structuring sacred scriptures, philosophies, and spiritual concepts into a connected, queryable semantic network. | [![Overview](https://img.shields.io/badge/Overview-0F766E?style=flat-square)](https://linktr.ee/Shriradhakrishnasharnam) |
+| ◈ **Shriradhakrishna Naam Jaap Sadhana** | ![Sadhana](https://img.shields.io/badge/Devotional_Practice-B45309?style=flat-square) | A dedicated spiritual initiative supporting disciplined Naam Jaap, devotion, and daily contemplative practice. | [![Live App](https://img.shields.io/badge/Live_App-B45309?style=flat-square)](https://shriradhakrishnasharnam.github.io/Shriradhakrishna-Naam-Jaap-Sadhana/) |
+| ◈ **Srishti Kalachakra** | ![Cosmology](https://img.shields.io/badge/Vedic_Cosmology_%26_Astrophysics-4C1D95?style=flat-square) | Interactive Streamlit cosmology app built with Astropy & Plotly — featuring a redshift calculator, Hubble explorer, live NASA feeds, and a 3D solar system. *(Closed-source)* | [![Live Demo](https://img.shields.io/badge/Live_App-4C1D95?style=flat-square)](YOUR_SRISHTI_KALACHAKRA_APP_URL) |
+| ◈ **Shriradhakrishnasharnam Meditation** | ![Meditation](https://img.shields.io/badge/Mindfulness_%26_Consciousness-D97706?style=flat-square) | Guiding seekers toward inner stillness, clarity, and elevated spiritual awareness through structured meditation. | [![Practice](https://img.shields.io/badge/Practice-D97706?style=flat-square)](https://youtube.com/Shriradhakrishnasharnam) |
+
+---
+
+## ❖ Devotional Music — The Samarpan (समर्पण)
+
+**The Samarpan (समर्पण)** — *"Radhe Krishna Kahiye, Jahi Vidhi Rakhe Krishna Tahi Vidhi Rahiye"* — is a devotional musical offering released under **Shriradhakrishnasharnam Records**, dedicated to complete surrender, remembrance, and inner serenity in the grace of Shri Radha Krishna.
+
+<div align="center">
+  <p><strong>Listen to the Track & Album</strong></p>
+  <a href="https://music.youtube.com/watch?v=w1aRBfrN5AY" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube_Music-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="YouTube Music Track" />
+  </a>
+  <a href="https://open.spotify.com/track/1HA7H3UB9mAnIx58t9gSyY" target="_blank">
+    <img src="https://img.shields.io/badge/Spotify_Track-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Track" />
+  </a>
+  <a href="https://music.apple.com/us/album/the-samarpana-radhe-krishna-kahiye-jahi-vidhi-rakhe/1796534783?i=1796534785" target="_blank">
+    <img src="https://img.shields.io/badge/Apple_Music_Album-FA243C?style=for-the-badge&logo=applemusic&logoColor=white" alt="Apple Music Album" />
+  </a>
+  <a href="https://www.jiosaavn.com/album/the-samarpana-%7c-radhe-krishna-kahiye-%7c-jahi-vidhi-rakhe-krishna-%7c-tahi-vidhi-rahiye/ayp9uFpqUyc_" target="_blank">
+    <img src="https://img.shields.io/badge/JioSaavn_Album-2BC5B4?style=for-the-badge&logo=jiosaavn&logoColor=white" alt="JioSaavn Album" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <p><strong>Official Label & Artist Profiles</strong></p>
+  <a href="https://www.youtube.com/@ShriradhakrishnasharnamRecords" target="_blank">
+    <img src="https://img.shields.io/badge/Shriradhakrishnasharnam_Records-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Shriradhakrishnasharnam Records Official Channel" />
+  </a>
+  <a href="https://open.spotify.com/artist/0HySZlvw1bRjbIewxD1BAS" target="_blank">
+    <img src="https://img.shields.io/badge/Spotify_Artist-111827?style=for-the-badge&logo=spotify&logoColor=1DB954" alt="Spotify Artist" />
+  </a>
+  <a href="https://music.apple.com/us/artist/b-r-shriradhakrishnasharnam/1796534784" target="_blank">
+    <img src="https://img.shields.io/badge/Apple_Music_Artist-111827?style=for-the-badge&logo=applemusic&logoColor=FA243C" alt="Apple Music Artist" />
+  </a>
+  <a href="https://www.jiosaavn.com/artist/b.-r.-shriradhakrishnasharnam-songs/sgfTa,2xjHk_" target="_blank">
+    <img src="https://img.shields.io/badge/JioSaavn_Artist-111827?style=for-the-badge&logo=jiosaavn&logoColor=2BC5B4" alt="JioSaavn Artist" />
+  </a>
+  <a href="https://soundcloud.com/shriradhakrishnasharnam" target="_blank">
+    <img src="https://img.shields.io/badge/SoundCloud-FF5500?style=for-the-badge&logo=soundcloud&logoColor=white" alt="SoundCloud" />
+  </a>
+  <a href="https://music.amazon.in/artists/B0DXFVZSHY/b-r-shriradhakrishnasharnam" target="_blank">
+    <img src="https://img.shields.io/badge/Amazon_Music-00A8E1?style=for-the-badge&logo=amazonmusic&logoColor=white" alt="Amazon Music" />
+  </a>
+</div>
+
+<br/>
+
+### ✦ Latest Release on Shriradhakrishnasharnam Records
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=20&duration=3500&pause=1000&color=D97706&center=true&vCenter=true&width=750&height=40&lines=Now+Streaming+on+Shriradhakrishnasharnam+Records;Auto-Updated+Latest+Devotional+Release" alt="Latest Release Ticker" />
+</div>
+
+<!-- YOUTUBE-RECORDS:START -->
+- *Run the GitHub Action workflow below to automatically display the single latest video from Shriradhakrishnasharnam Records here.*
+<!-- YOUTUBE-RECORDS:END -->
 
 ---
 
@@ -68,11 +142,41 @@ As a visionary, prolific writer, and global speaker, I believe Artificial Intell
 
 ---
 
+## ❖ Tech Stack & Research Tools
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Astropy](https://img.shields.io/badge/Astropy-1E1B4B?style=for-the-badge&logo=nasa&logoColor=F59E0B)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+![RDF](https://img.shields.io/badge/RDF_%2F_Semantic_Web-0F766E?style=for-the-badge&logo=w3c&logoColor=white)
+![NetworkX](https://img.shields.io/badge/NetworkX-1E3A8A?style=for-the-badge&logo=python&logoColor=white)
+![GitHub Codespaces](https://img.shields.io/badge/GitHub_Codespaces-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+## ❖ Publications, Talks & Writing
+
+- ◈ **Doctoral Research (In Progress):** *Cosmological Frameworks in the Shrimad Bhagavatam and Modern Astrophysics* — Comparative Religion & Philosophy, Sampurnanand Sanskrit Vishwavidyalaya, Varanasi.
+- ◈ **Talks & Discourses:** Keynotes, spiritual-AI dialogues, and philosophical lectures available on [YouTube (@Shriradhakrishnasharnam)](https://youtube.com/Shriradhakrishnasharnam).
+- ◈ **Essays, Papers & Articles:** Explorations on AI ethics, Vedic knowledge systems, and consciousness via [Linktree](https://linktr.ee/Shriradhakrishnasharnam).
+
+### ✦ Latest from My Blog
+<!-- BLOG-POST-LIST:START -->
+- *Connect your blog RSS feed via GitHub Actions to auto-populate your latest posts here.*
+<!-- BLOG-POST-LIST:END -->
+
+---
+
 ## ❖ GitHub Analytics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Shriradhakrishnasharnam&show_icons=true&theme=tokyonight&hide_border=true&title_color=F59E0B&icon_color=F59E0B" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shriradhakrishnasharnam&layout=compact&theme=tokyonight&hide_border=true&title_color=F59E0B" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Shriradhakrishnasharnam&show_icons=true&theme=tokyonight&hide_border=true&title_color=F59E0B&icon_color=F59E0B&custom_title=B.+R.+Shriradhakrishnasharnam%27s+GitHub+Stats&card_width=540" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shriradhakrishnasharnam&layout=compact&theme=tokyonight&hide_border=true&title_color=F59E0B&icon_color=F59E0B" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -93,17 +197,28 @@ As a visionary, prolific writer, and global speaker, I believe Artificial Intell
   <a href="https://youtube.com/Shriradhakrishnasharnam" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-CC0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
+  <a href="https://www.youtube.com/@ShriradhakrishnasharnamRecords" target="_blank">
+    <img src="https://img.shields.io/badge/Records_Channel-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="Shriradhakrishnasharnam Records" />
+  </a>
   <a href="https://twitter.com/Shriradhakrsna" target="_blank">
     <img src="https://img.shields.io/badge/X_/_Twitter-111827?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+  </a>
+  <a href="mailto:Shriradhakrishnasharnamji@gmail.com">
+    <img src="https://img.shields.io/badge/Email-B45309?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
+  <p><em>Contributions directly fund open Spiritual Knowledge System research, AI-for-spirituality tools, and non-profit educational initiatives at Shriradhakrishnasharnam Informatics.</em></p>
   <a href="https://www.buymeacoffee.com/Shriradhakrishn" target="_blank">
-    <img src="https://img.shields.io/badge/Support_Our_Non--Profit-Buy_Me_A_Coffee-D97706?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" />
+    <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-D97706?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" />
   </a>
+  <a href="https://www.paypal.com/paypalme/Shriradhakrishnasrnm" target="_blank">
+    <img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal" />
+  </a>
+  <img src="https://img.shields.io/badge/UPI-Shriradhakrishnasharnam%40upi-0F766E?style=for-the-badge&logo=googlepay&logoColor=white" alt="UPI ID: Shriradhakrishnasharnam@upi" />
 </div>
 
 <br/>
