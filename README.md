@@ -120,7 +120,7 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 - [Tera Krishna Ji Karenge Beda Par | तेरा कृष्ण जी करेंगे बेड़ा पार उदासी मन काहे को करे | Heal Stress](https://www.youtube.com/watch?v=D0hqGzf7UGU)
 <!-- SHRIRADHAKRISHNASHARNAM-RECORDS:END -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=20&duration=3500&pause=1000&color=D97706&center=true&vCenter=true&width=750&height=40&lines=Now+Streaming+on+Shriradhakrishnasharnam+Records;Devotional+Release" alt="Latest Release Ticker" />
+  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=32&duration=3500&pause=1000&color=D97706&center=true&vCenter=true&width=750&height=40&lines=Now+Streaming+on+Shriradhakrishnasharnam+Records;Devotional+Release" alt="Latest Release Ticker" />
 </div>
 
 <!-- YOUTUBE-RECORDS:START -->
@@ -162,7 +162,7 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 
 ## ❖ Publications, Talks & Writing
 
-- ◈ **Doctoral Research (In Progress):** *Cosmological Frameworks in the Shrimad Bhagavatam and Modern Astrophysics* — Comparative Religion & Philosophy, Sampurnanand Sanskrit Vishwavidyalaya, Varanasi.
+- ◈ **Doctoral Research:** *Cosmological Frameworks in the Shrimad Bhagavatam and Modern Astrophysics* — Comparative Religion & Philosophy, Sampurnanand Sanskrit Vishwavidyalaya, Varanasi.
 - ◈ **Talks & Discourses:** Keynotes, spiritual-AI dialogues, and philosophical lectures available on [YouTube (@Shriradhakrishnasharnam)](https://youtube.com/Shriradhakrishnasharnam).
 - ◈ **Essays, Papers & Articles:** Explorations on AI ethics, Vedic knowledge systems, and consciousness via [Linktree](https://linktr.ee/Shriradhakrishnasharnam).
 
