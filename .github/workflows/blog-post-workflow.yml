@@ -1,1 +1,31 @@
+name: Blogs and Shriradhakrishnasharnam Records Video
 
+on:
+  schedule:
+    # Runs automatically every day at 12:00 AM UTC (5:30 AM IST)
+    - cron: '0 0 * * *'
+  workflow_dispatch: # Allows manual trigger anytime
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Update README with blog posts and Shriradhakrishnasharnam Records video
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Pull latest posts from Blogspot and WordPress
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          max_post_count: 5
+          feed_list: "https://shriradhakrishnasharnam.blogspot.com/feeds/posts/default?alt=rss,https://shriradhakrishnasharnam.wordpress.com/feed/"
+
+      - name: Pull single latest video from Shriradhakrishnasharnam Records
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: "SHRIRADHAKRISHNASHARNAM-RECORDS"
+          max_post_count: 1
+          feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UC8E-CUve6d_cVyjhIBNE2Jg"
