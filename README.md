@@ -41,7 +41,7 @@
 
 **Jai Shri Radha Krishna!** I am **B R Shriradhakrishnasharnam** (`@Shriradhakrishnasharnam`), Founder & CEO of **Shriradhakrishnasharnam Informatics** — a non-profit organization dedicated to advancing **Artificial Intelligence** and **Spiritual Knowledge Systems**.
 
-I am also a **Ph.D. in Comparative Religion & Philosophy**, where my doctoral research examines the *Shrimad Bhagavatam* creation doctrine alongside modern cosmology.
+I hold a **Ph.D. in Comparative Religion & Philosophy**, where my doctoral research examines the *Shrimad Bhagavatam* creation doctrine alongside modern cosmology.
 
 As a visionary, prolific writer, devotional music artist, and global speaker, I believe Artificial Intelligence can serve as a transformative bridge to deepen the understanding, preservation, and living practice of spirituality — harmonizing rigorous scientific inquiry with timeless Vedic consciousness.
 
@@ -209,7 +209,7 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 ## ❖ GitHub Analytics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Shriradhakrishnasharnam&show_icons=true&theme=tokyonight&hide_border=true&title_color=F59E0B&icon_color=F59E0B&custom_title=B.+R.+Shriradhakrishnasharnam%27s+GitHub+Stats&card_width=540" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Shriradhakrishnasharnam&show_icons=true&theme=tokyonight&hide_border=true&title_color=F59E0B&icon_color=F59E0B&custom_title=Professor+B.+R.+Shriradhakrishnasharnam%27s+GitHub+Stats&card_width=540" alt="GitHub Stats" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shriradhakrishnasharnam&layout=compact&theme=tokyonight&hide_border=true&title_color=F59E0B&icon_color=F59E0B" alt="Top Languages" />
 </div>
 
