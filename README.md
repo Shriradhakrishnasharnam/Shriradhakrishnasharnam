@@ -116,9 +116,10 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 <br/>
 
 ### ✦ Latest Release on Shriradhakrishnasharnam Records
-
+<!-- SHRIRADHAKRISHNASHARNAM-RECORDS:START -->
+<!-- SHRIRADHAKRISHNASHARNAM-RECORDS:END -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=20&duration=3500&pause=1000&color=D97706&center=true&vCenter=true&width=750&height=40&lines=Now+Streaming+on+Shriradhakrishnasharnam+Records;Auto-Updated+Latest+Devotional+Release" alt="Latest Release Ticker" />
+  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=20&duration=3500&pause=1000&color=D97706&center=true&vCenter=true&width=750&height=40&lines=Now+Streaming+on+Shriradhakrishnasharnam+Records;Devotional+Release" alt="Latest Release Ticker" />
 </div>
 
 <!-- YOUTUBE-RECORDS:START -->
@@ -167,6 +168,14 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 
 ### ✦ Latest from My Blog
 <!-- BLOG-POST-LIST:START -->
+
+**Blogspot**
+<!-- BLOGSPOT-POST-LIST:START -->
+<!-- BLOGSPOT-POST-LIST:END -->
+
+**WordPress**
+<!-- WORDPRESS-POST-LIST:START -->
+<!-- WORDPRESS-POST-LIST:END -->
 - [If You Can&#39;t Rule the Nation, Break the Nation – The Deep State War on India&#39;s Rise](https://shriradhakrishnasharnam.blogspot.com/2026/07/if-you-cant-rule-nation-break-nation_0149254763.html)
 - [The Samarpan](https://shriradhakrishnasharnam.blogspot.com/2026/07/the-samarpan.html)
 - [Designing the Web : Crafting Digital Experiences](https://shriradhakrishnasharnam.blogspot.com/2026/07/designing-web-crafting-digital.html)
