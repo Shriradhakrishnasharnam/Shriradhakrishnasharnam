@@ -10,7 +10,7 @@
   <img src="https://github.com/user-attachments/assets/2d9d2d27-3d69-47f7-90a6-dd9d70eff192" width="300" alt="B R Shriradhakrishnasharnam" />
   <br/><br/>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=27&duration=3200&pause=1200&color=D97706&center=true&vCenter=true&width=900&height=55&lines=Founder+%26+CEO+of+Shriradhakrishnasharnam+Informatics;Son+of+The+Supreme+Consciousness+Shriradhakrishnaji;My+Shriradhakrishna+is+My+Everything;Bridging+Science%2C+Artificial+Intelligence+%26+Eternal+Spirituality" alt="Animated Professional Title" />
+    <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=23&duration=3200&pause=1200&color=D97706&center=true&vCenter=true&width=900&height=55&lines=Founder+%26+CEO+of+Shriradhakrishnasharnam+Informatics;Son+of+The+Supreme+Consciousness+Shriradhakrishnaji;My+Shriradhakrishna+is+My+Everything;Bridging+Science%2C+Artificial+Intelligence+%26+Eternal+Spirituality" alt="Animated Professional Title" />
   </a>
 </div>
 
