@@ -167,7 +167,11 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 
 ### ✦ Latest from My Blog
 <!-- BLOG-POST-LIST:START -->
-- *Connect your blog RSS feed via GitHub Actions to auto-populate your latest posts here.*
+- [Exploring Samarpan: A Devotional Musical Journey](https://shriradhakrishnasharnam.wordpress.com/2026/07/18/exploring-samarpan-a-devotional-musical-journey/)
+- [Refutation of Meat Consumption and Animal Sacrifice in the Vedas: An Evidence-Based Analysis](https://shriradhakrishnasharnam.wordpress.com/2025/02/02/refutation-of-meat-consumption-and-animal-sacrifice-in-the-vedas-an-evidence-based-analysis/)
+- [Scientific Temperament and the Rational Basis for Belief in God](https://shriradhakrishnasharnam.wordpress.com/2025/01/15/scientific-temperament-and-the-rational-basis-for-belief-in-god/)
+- [Spiritual Knowledge Yajna: Srimad Bhagavatam Purana Katha Parayana](https://shriradhakrishnasharnam.wordpress.com/2024/12/27/spiritual-knowledge-yajna-srimad-bhagavatam-purana-katha-parayana/)
+- [Shriradhakrishnasharnam Informatics: Innovating Free Firefox Extensions for Smarter and Safer Browsing](https://shriradhakrishnasharnam.wordpress.com/2024/12/24/shriradhakrishnasharnam-informatics-innovating-free-firefox-extensions-for-smarter-and-safer-browsing/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
