@@ -178,6 +178,9 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 
 **WordPress**
 <!-- WORDPRESS-POST-LIST:START -->
+- [Exploring Samarpan: A Devotional Musical Journey](https://shriradhakrishnasharnam.wordpress.com/2026/07/18/exploring-samarpan-a-devotional-musical-journey/)
+- [Refutation of Meat Consumption and Animal Sacrifice in the Vedas: An Evidence-Based Analysis](https://shriradhakrishnasharnam.wordpress.com/2025/02/02/refutation-of-meat-consumption-and-animal-sacrifice-in-the-vedas-an-evidence-based-analysis/)
+- [Scientific Temperament and the Rational Basis for Belief in God](https://shriradhakrishnasharnam.wordpress.com/2025/01/15/scientific-temperament-and-the-rational-basis-for-belief-in-god/)
 <!-- WORDPRESS-POST-LIST:END -->
 - [If You Can&#39;t Rule the Nation, Break the Nation – The Deep State War on India&#39;s Rise](https://shriradhakrishnasharnam.blogspot.com/2026/07/if-you-cant-rule-nation-break-nation_0149254763.html)
 - [The Samarpan](https://shriradhakrishnasharnam.blogspot.com/2026/07/the-samarpan.html)
