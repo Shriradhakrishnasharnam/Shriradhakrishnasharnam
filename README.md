@@ -69,6 +69,23 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 
 ---
 
+---
+
+## ❖ Firefox Extensions
+
+| Extension | Category | Purpose & Features | Link |
+| :--- | :--- | :--- | :--- |
+| ◈ **Web Privacy Defender** | ![Privacy](https://img.shields.io/badge/Privacy_%26_Security-0F766E?style=flat-square) | Lightweight tool that prevents WebRTC leaks in real time so your true IP address stays hidden, even when using a VPN. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/web-privacy-defender/) |
+| ◈ **Background Video Player** | ![Media](https://img.shields.io/badge/Media_%26_Multitasking-1E1B4B?style=flat-square) | Enables uninterrupted background video and audio playback on platforms like YouTube and Vimeo for seamless multitasking on desktop and Android. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/background-video-player/) |
+| ◈ **Stream Audio Only** | ![Audio](https://img.shields.io/badge/Bandwidth_Saver-B45309?style=flat-square) | Streams audio exclusively from YouTube without loading video — ideal for listening to music, podcasts, and lectures while conserving data. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/stream-audio-only/) |
+| ◈ **Google Search Enhancer** | ![Search](https://img.shields.io/badge/Search_Optimization-4C1D95?style=flat-square) | Optimizes the Google Search experience on Firefox for mobile and tablet users with zero data collection. | [![Get Add-on](https://img.shields.io/badge/Firefox_Add--on-FF7139?style=flat-square&logo=firefox-browser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/google-search-enhancer/) |
+
+<div align="center">
+  <a href="https://addons.mozilla.org/en-US/firefox/user/14712549/" target="_blank">
+    <img src="https://img.shields.io/badge/View_All_Extensions-Mozilla_Add--ons_Profile-FF7139?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Mozilla Add-ons Developer Profile" />
+  </a>
+</div>
+
 ## ❖ Devotional Music — The Samarpan (समर्पण)
 
 **The Samarpan (समर्पण)** — *"Radhe Krishna Kahiye, Jahi Vidhi Rakhe Krishna Tahi Vidhi Rahiye"* — is a devotional musical offering released under **Shriradhakrishnasharnam Records**, dedicated to complete surrender, remembrance, and inner serenity in the grace of Shri Radha Krishna.
