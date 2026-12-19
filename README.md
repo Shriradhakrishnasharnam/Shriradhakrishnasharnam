@@ -171,6 +171,9 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 
 **Blogspot**
 <!-- BLOGSPOT-POST-LIST:START -->
+- [If You Can&#39;t Rule the Nation, Break the Nation – The Deep State War on India&#39;s Rise](https://shriradhakrishnasharnam.blogspot.com/2026/07/if-you-cant-rule-nation-break-nation_0149254763.html)
+- [The Samarpan](https://shriradhakrishnasharnam.blogspot.com/2026/07/the-samarpan.html)
+- [Designing the Web : Crafting Digital Experiences](https://shriradhakrishnasharnam.blogspot.com/2026/07/designing-web-crafting-digital.html)
 <!-- BLOGSPOT-POST-LIST:END -->
 
 **WordPress**
