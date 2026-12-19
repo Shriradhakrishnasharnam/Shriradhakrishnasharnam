@@ -41,13 +41,13 @@
 
 **Jai Shri Radha Krishna!** I am **B R Shriradhakrishnasharnam** (`@Shriradhakrishnasharnam`), Founder & CEO of **Shriradhakrishnasharnam Informatics** — a non-profit organization dedicated to advancing **Artificial Intelligence** and **Spiritual Knowledge Systems**.
 
-I am also a **Ph.D. Research Scholar in Comparative Religion & Philosophy at Sampurnanand Sanskrit Vishwavidyalaya, Varanasi**, where my doctoral research examines the *Shrimad Bhagavatam* creation doctrine alongside modern cosmology.
+I am also a **Ph.D. in Comparative Religion & Philosophy**, where my doctoral research examines the *Shrimad Bhagavatam* creation doctrine alongside modern cosmology.
 
 As a visionary, prolific writer, devotional music artist, and global speaker, I believe Artificial Intelligence can serve as a transformative bridge to deepen the understanding, preservation, and living practice of spirituality — harmonizing rigorous scientific inquiry with timeless Vedic consciousness.
 
 > *"Where modern intelligence meets eternal consciousness, technology becomes a path to inner awakening."*
 
-- ✦ **Academic Affiliation:** Ph.D. Research Scholar, Comparative Religion & Philosophy, Sampurnanand Sanskrit Vishwavidyalaya, Varanasi
+- ✦ **Academic Affiliation:** Ph.D., Comparative Religion & Philosophy
 - ✦ **Research Focus:** Examining the *Shrimad Bhagavatam* creation doctrine in dialogue with modern astrophysics and cosmology
 - ✦ **Mission:** Building intelligent systems and structured frameworks that bridge science and spirituality
 - ✦ **Current Studies:** *Shrimad Bhagavad Gita*, *Shrimad Bhagavatam Mahapuran*, Astrophysics, and Artificial Intelligence
