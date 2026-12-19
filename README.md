@@ -167,11 +167,11 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 
 ### ✦ Latest from My Blog
 <!-- BLOG-POST-LIST:START -->
+- [If You Can&#39;t Rule the Nation, Break the Nation – The Deep State War on India&#39;s Rise](https://shriradhakrishnasharnam.blogspot.com/2026/07/if-you-cant-rule-nation-break-nation_0149254763.html)
+- [The Samarpan](https://shriradhakrishnasharnam.blogspot.com/2026/07/the-samarpan.html)
+- [Designing the Web : Crafting Digital Experiences](https://shriradhakrishnasharnam.blogspot.com/2026/07/designing-web-crafting-digital.html)
 - [Exploring Samarpan: A Devotional Musical Journey](https://shriradhakrishnasharnam.wordpress.com/2026/07/18/exploring-samarpan-a-devotional-musical-journey/)
-- [Refutation of Meat Consumption and Animal Sacrifice in the Vedas: An Evidence-Based Analysis](https://shriradhakrishnasharnam.wordpress.com/2025/02/02/refutation-of-meat-consumption-and-animal-sacrifice-in-the-vedas-an-evidence-based-analysis/)
-- [Scientific Temperament and the Rational Basis for Belief in God](https://shriradhakrishnasharnam.wordpress.com/2025/01/15/scientific-temperament-and-the-rational-basis-for-belief-in-god/)
-- [Spiritual Knowledge Yajna: Srimad Bhagavatam Purana Katha Parayana](https://shriradhakrishnasharnam.wordpress.com/2024/12/27/spiritual-knowledge-yajna-srimad-bhagavatam-purana-katha-parayana/)
-- [Shriradhakrishnasharnam Informatics: Innovating Free Firefox Extensions for Smarter and Safer Browsing](https://shriradhakrishnasharnam.wordpress.com/2024/12/24/shriradhakrishnasharnam-informatics-innovating-free-firefox-extensions-for-smarter-and-safer-browsing/)
+- [Shri Krishna: The Supreme Godhead and His Eternal Teachings](https://shriradhakrishnasharnam.blogspot.com/2025/02/shri-krishna-supreme-godhead-and-his.html)
 <!-- BLOG-POST-LIST:END -->
 
 ---
