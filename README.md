@@ -231,7 +231,6 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
   <a href="https://www.paypal.com/paypalme/Shriradhakrishnasrnm" target="_blank">
     <img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal" />
   </a>
-  <img src="https://img.shields.io/badge/UPI-Shriradhakrishnasharnam%40upi-0F766E?style=for-the-badge&logo=googlepay&logoColor=white" alt="UPI ID: Shriradhakrishnasharnam@upi" />
 </div>
 
 <br/>
