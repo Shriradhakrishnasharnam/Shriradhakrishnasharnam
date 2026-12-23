@@ -1,0 +1,66 @@
+name: Update Organization Repos
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Runs daily at midnight UTC
+  workflow_dispatch:    # Lets you trigger it manually anytime
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Fetch org repos and update README
+        run: |
+          python3 - << 'EOF'
+          import json, re, urllib.request
+
+          ORG = "Shriradhakrishnasharnam-Informatics"
+          URL = f"https://api.github.com/orgs/{ORG}/repos?type=public&sort=updated&per_page=100"
+
+          req = urllib.request.Request(URL, headers={"User-Agent": "readme-updater"})
+          with urllib.request.urlopen(req) as resp:
+              repos = json.loads(resp.read().decode())
+
+          rows = [
+              "| Project | Description | Language | Stars |",
+              "| :--- | :--- | :--- | :---: |",
+          ]
+          for r in repos:
+              if r["name"] == ".github" or r.get("archived"):
+                  continue
+              name = r["name"]
+              url = r["html_url"]
+              desc = (r.get("description") or "—").replace("|", "-")
+              lang = r.get("language") or "—"
+              stars = r.get("stargazers_count", 0)
+              rows.append(f"| [**{name}**]({url}) | {desc} | {lang} | ⭐ {stars} |")
+
+          table = "\n".join(rows) if len(rows) > 2 else "_No public repositories yet._"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          updated = re.sub(
+              r"(<!-- ORG_REPOS:START -->).*?(<!-- ORG_REPOS:END -->)",
+              lambda m: f"{m.group(1)}\n{table}\n{m.group(2)}",
+              content,
+              flags=re.DOTALL,
+          )
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || git commit -m "Update Shriradhakrishnasharnam-Informatics repos"
+          git push
