@@ -263,6 +263,9 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
 
 <div align="center">
   <p><em>Contributions directly fund open Spiritual Knowledge System research, AI-for-spirituality tools, and non-profit educational initiatives at Shriradhakrishnasharnam Informatics.</em></p>
+  <a href="https://github.com/sponsors/Shriradhakrishnasharnam" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub_Sponsors-1E1B4B?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA" alt="GitHub Sponsors" />
+  </a>
   <a href="https://www.buymeacoffee.com/Shriradhakrishn" target="_blank">
     <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-D97706?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" />
   </a>
