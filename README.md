@@ -101,6 +101,15 @@ As a visionary, prolific writer, devotional music artist, and global speaker, I 
   </a>
 </div>
 
+---
+
+## ❖ Shriradhakrishnasharnam Informatics Projects
+
+<!-- ORG_REPOS:START -->
+<!-- ORG_REPOS:END -->
+
+---
+
 ## ❖ Devotional Music — The Samarpan (समर्पण)
 
 **The Samarpan (समर्पण)** — *"Radhe Krishna Kahiye, Jahi Vidhi Rakhe Krishna Tahi Vidhi Rahiye"* — is a devotional musical offering released under **Shriradhakrishnasharnam Records**, dedicated to complete surrender, remembrance, and inner serenity in the grace of Shri Radha Krishna.
