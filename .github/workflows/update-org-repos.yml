@@ -18,30 +18,79 @@ jobs:
       - name: Fetch org repos and update README
         run: |
           python3 - << 'EOF'
-          import json, re, urllib.request
+          import json, re, urllib.parse, urllib.request
 
           ORG = "Shriradhakrishnasharnam-Informatics"
           URL = f"https://api.github.com/orgs/{ORG}/repos?type=public&sort=updated&per_page=100"
+
+          LANG_COLORS = {
+              "Python": "3776AB",
+              "JavaScript": "D97706",
+              "TypeScript": "2563EB",
+              "HTML": "EA580C",
+              "CSS": "7C3AED",
+              "Java": "B45309",
+              "C": "475569",
+              "C++": "6D28D9",
+              "Rust": "C2410C",
+              "Go": "0284C7",
+              "Shell": "059669",
+              "R": "1D4ED8",
+          }
+
+          def shield_escape(text):
+              text = text.replace("-", "--").replace("_", "__")
+              return urllib.parse.quote(text, safe="")
 
           req = urllib.request.Request(URL, headers={"User-Agent": "readme-updater"})
           with urllib.request.urlopen(req) as resp:
               repos = json.loads(resp.read().decode())
 
           rows = [
-              "| Project | Description | Language | Stars |",
-              "| :--- | :--- | :--- | :---: |",
+              "| Project | Focus / Stack | Description | Action |",
+              "| :--- | :---: | :--- | :---: |",
           ]
+
           for r in repos:
               if r["name"] == ".github" or r.get("archived"):
                   continue
-              name = r["name"]
-              url = r["html_url"]
-              desc = (r.get("description") or "—").replace("|", "-")
-              lang = r.get("language") or "—"
-              stars = r.get("stargazers_count", 0)
-              rows.append(f"| [**{name}**]({url}) | {desc} | {lang} | ⭐ {stars} |")
 
-          table = "\n".join(rows) if len(rows) > 2 else "_No public repositories yet._"
+              # Clean title: "Srishti-Kalachakra" -> "❖ Srishti Kalachakra"
+              clean_name = r["name"].replace("-", " ").replace("_", " ").strip()
+              title_cell = f"**❖ {clean_name}**"
+
+              # Badge in column 2: uses primary language or first topic
+              topics = r.get("topics") or []
+              label = r.get("language") or (topics[0].replace("-", " ").title() if topics else "Open Source")
+              color = LANG_COLORS.get(label, "6B21A8")
+              badge_url = f"https://img.shields.io/badge/{shield_escape(label)}-{color}?style=flat-square"
+              stack_cell = f"![{label}]({badge_url})"
+
+              # Clean description (removes accidental outer quotes & breaks)
+              raw_desc = (r.get("description") or "Open-source project by Shriradhakrishnasharnam Informatics.").strip()
+              desc = raw_desc.strip('"').replace("|", "-").replace("\n", " ")
+
+              # Compact action button(s) in column 4
+              repo_url = r["html_url"]
+              action_cell = f"[![View](https://img.shields.io/badge/VIEW-FF6611?style=flat-square)]({repo_url})"
+
+              homepage = (r.get("homepage") or "").strip()
+              if homepage.startswith("http"):
+                  action_cell += f"<br>[![Live](https://img.shields.io/badge/LIVE-16A34A?style=flat-square)]({homepage})"
+
+              rows.append(f"| {title_cell} | {stack_cell} | {desc} | {action_cell} |")
+
+          if len(rows) > 2:
+              footer = (
+                  "\n\n<p align=\"center\">\n"
+                  f"  <a href=\"https://github.com/{ORG}\">\n"
+                  f"    <img src=\"https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-SHRIRADHAKRISHNASHARNAM%20INFORMATICS-FF6611?style=for-the-badge&logo=github&logoColor=white&labelColor=333333\" alt=\"View All Projects\" />\n"
+                  "  </a>\n"
+                  "</p>"
+              )
+              table = "\n".join(rows) + footer
+          else:
+              table = "_No public repositories yet._"
 
           with open("README.md", "r", encoding="utf-8") as f:
               content = f.read()
